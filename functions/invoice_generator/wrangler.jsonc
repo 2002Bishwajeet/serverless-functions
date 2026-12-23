@@ -1,0 +1,8 @@
+{
+  // The invoicer runs entirely in the browser, so it is served as static files.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "invoicer",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./src" },
+  "routes": [{ "pattern": "invoicer.cloudx.run", "custom_domain": true }]
+}
